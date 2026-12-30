@@ -285,7 +285,7 @@ Third-party content should be properly attributed and its licensing conditions c
 
 Where contributions are incorporated into ICSL resources, reasonable acknowledgment should be provided to their authors.
 
-Attribution should identify the contributor, resource title, source, and relevant modifications where applicable.
+Where contributions are incorporated into ICSL resources, reasonable acknowledgment should be provided to their authors. Attribution should identify the contributor, resource title, source, and relevant modifications where applicable. Contributors and users should follow the attribution requirements of the applicable license.
 
 ## 8. CONTRIBUTION REVIEW PROCESS
 
@@ -323,6 +323,10 @@ Significant accepted changes should be documented through appropriate version hi
 
 This process is intended to support quality and collaboration. It should not create unnecessary barriers to lawful use, adaptation, or independent development under the open license.
 
+During the initial development phase, designated project maintainers may coordinate submissions, facilitate reviews, communicate feedback, and manage the publication of accepted materials. These responsibilities are administrative and do not create exclusive ownership over ICSL or restrict the rights granted to users under its open license.
+
+Contributions may be published as community resources, proposed materials, or revisions to maintained foundational documents. Publication as a community resource does not automatically make a submission part of the official foundational framework. Substantial changes to foundational documents should follow the applicable review, approval, and version-control arrangements.
+
 ## 9. PARTICIPATION THROUGH GITHUB
 
 The ICSL GitHub repository provides a public platform for sharing and improving project materials.
@@ -332,6 +336,8 @@ Repository:
 https://github.com/icslconcept/icsl-framework
 
 Interested contributors may participate through available GitHub features.
+
+The availability of particular GitHub features may depend on repository settings. Contributors who are unfamiliar with GitHub may use other publicly identified project communication or submission channels when available.
 
 ### 9.1 Issues
 
