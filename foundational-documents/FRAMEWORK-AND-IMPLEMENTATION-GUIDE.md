@@ -49,6 +49,8 @@ Teaching should emphasize the digital skill or concept rather than focusing only
 
 Where practical, learners should be able to apply the same digital concepts across different devices.
 
+In this framework, device-independent means that digital skills are not restricted to one device, operating system, or application. Computers and smartphones serve as important learning environments through which transferable digital concepts and skills can be developed.
+
 ### 3.3 Practical Learning
 
 Digital literacy should involve meaningful activities, demonstrations, guided practice, independent tasks, and real-world applications.
@@ -284,6 +286,7 @@ They identify similarities, differences, limitations, and alternative methods.
 Learners independently apply the knowledge and skills acquired.
 
 Activities should encourage confidence, creativity, and practical problem-solving.
+The stages are intended to support effective instruction and should not be interpreted as a requirement that every lesson must follow all seven stages.
 
 **Example:** Learners organize their own schoolwork into appropriately named folders.
 
@@ -374,6 +377,8 @@ Possible approaches include:
 ## 8. ASSESSMENT AND EVALUATION
 
 Assessment under ICSL should measure learners' understanding, practical ability, adaptability, and responsible use of digital technologies.
+
+ICSL does not prescribe a universal grading system, examination format, or certification standard. These remain the responsibility of the adopting institution.
 
 Educators may use the following assessment approaches:
 
@@ -507,11 +512,9 @@ As an open framework, ICSL welcomes constructive contributions, revisions, and c
 
 ## 14. OPENNESS AND ADAPTATION
 
-ICSL is an open educational framework licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+ICSL's foundational materials in this repository are released under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 
-Users may share, adapt, and build upon the framework, including for educational and other permitted purposes, provided they comply with the license terms.
-
-Appropriate attribution should be given, and adaptations must be distributed under the same license.
+Users may share and adapt the licensed materials, including for commercial purposes, provided they comply with the license requirements, including appropriate attribution, indication of changes, and distribution of adaptations under the same license.
 
 ICSL encourages institutions and communities to adapt the framework to local educational needs while acknowledging its original identity and foundational principles.
 
