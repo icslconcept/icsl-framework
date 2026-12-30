@@ -168,6 +168,8 @@ ICSL may establish voluntary coordination arrangements to support communication,
 
 Such coordination should facilitate collaboration rather than restrict participation or undermine the open character of the framework.
 
+During the initial development phase, designated project maintainers may coordinate the publication, organization, and maintenance of foundational materials and official project communication channels. These responsibilities are administrative and facilitative in nature and do not create exclusive ownership over the framework or restrict the rights of others to adopt, adapt, and develop materials under the applicable open license.
+
 ### 8.4 Decision-Making
 
 Proposed changes to official ICSL materials should be discussed openly and reviewed according to their relevance, educational value, clarity, consistency, accessibility, and alignment with the framework's foundational principles.
@@ -175,6 +177,8 @@ Proposed changes to official ICSL materials should be discussed openly and revie
 Community review and feedback should be considered before significant changes are formally adopted into maintained editions.
 
 Where disagreements arise, participants should prioritize respectful discussion, transparent reasoning, and the educational purpose of ICSL.
+
+For maintained editions, designated maintainers may coordinate the review and publication of proposed changes, taking into consideration community feedback and the documented reasons for accepting, modifying, or declining proposals. The publication of a maintained edition should not be interpreted as restricting independent adaptations permitted under the open license.
 
 ### 8.5 Institutional Independence
 
@@ -261,6 +265,16 @@ The open license governing educational materials does not automatically grant pe
 
 The use of ICSL's name, visual identity, and branding should be truthful and should not mislead users about the origin or endorsement of a particular adaptation.
 
+Institutions and individuals may identify themselves as users, adopters, or adapters of ICSL where accurate. However, adoption or adaptation alone does not establish official representation, endorsement, partnership, or affiliation with the project.
+
+### 10.6 Contributions and Third-Party Materials:
+
+Contributors submitting original educational materials for inclusion in the maintained ICSL collection should identify the applicable license and confirm that they have the necessary rights to contribute the materials.
+
+Unless another compatible licensing arrangement is explicitly agreed upon and clearly identified, original contributions intended for inclusion in the CC BY-SA 4.0 licensed foundational collection should be submitted under the same license.
+
+Third-party materials must retain their applicable copyright notices and licensing conditions. Materials should not be incorporated where the contributor lacks the necessary permission or where the applicable license is incompatible with the intended distribution.
+
 ## 11. QUALITY AND INTEGRITY
 
 ICSL encourages contributors and adopting institutions to uphold the following standards:
@@ -285,6 +299,8 @@ Contributions should be relevant to the educational objectives of ICSL and shoul
 Community coordination processes may establish reasonable procedures for reviewing submissions, addressing inappropriate contributions, and maintaining the integrity of shared project spaces.
 
 Such procedures should be transparent and consistent with the open nature of ICSL.
+
+Individuals participating in the review or coordination of contributions should disclose any significant personal, institutional, or financial interests that could reasonably affect their judgment. Review decisions should be based on the educational merit, relevance, quality, and consistency of proposed contributions with the framework's principles.
 
 ## 13. REVIEW AND AMENDMENT OF THE CHARTER
 
